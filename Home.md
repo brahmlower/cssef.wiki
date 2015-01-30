@@ -1,4 +1,4 @@
 # The Cyber Security Scoring Engine wiki
 
-### Disclaimer
-This project is still under heavy development. Feel free to use it, but know that it's state of operation may vary drastically from one commit to another. Once the project has reached a stable state, I'll create a stable branch for it.
+### Development Indicators
+This wiki is laid out such that pages or sections of documentation are allocated for as of yet, unimplemented features. These pages will have an exclamation mark (!) appended to their link in the table of contents, as well as a clear 'coming soon' banner on the page.
