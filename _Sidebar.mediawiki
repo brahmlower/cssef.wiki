@@ -25,7 +25,7 @@
 *** Service Statistics
 *** Inject Response
 *** Incident Response
-* Pluggins
+* [https://github.com/bplower/cssef/wiki/Plugins Plugins]
 ** Usage
 ** Development
 ** Endpoint Reference
