@@ -1,0 +1,34 @@
+* Home
+* Installation
+** Production
+** Development
+* Usage
+** Site Administration
+*** Home Page Content
+*** Site Settings
+*** Service Modules
+*** Organization Management
+*** Administrator Accounts
+** Organizations
+*** User Management
+*** Competition Creation
+*** Competition Management
+*** Settings
+*** Teams
+*** Services
+*** Injects
+*** Incident Response
+*** Scoring
+** Competitors (Blue Team)
+*** Logging In
+*** Service Status
+*** Service Statistics
+*** Inject Response
+*** Incident Response
+* Pluggins
+** Usage
+** Development
+** Endpoint Reference
+* Internals
+** Celery
+* API
