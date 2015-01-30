@@ -1,4 +1,4 @@
-* Home
+* [https://github.com/bplower/cssef/wiki Home]
 * Installation
 ** Production
 ** Development
