@@ -2,7 +2,7 @@
 * [https://github.com/bplower/cssef/wiki/Installation Installation]
 ** ![https://github.com/bplower/cssef/wiki/Production-Installation Production]
 ** ![https://github.com/bplower/cssef/wiki/Development-Installation Development]
-* Usage
+* [https://github.com/bplower/cssef/wiki/Usage Usage]
 ** Site Administration
 *** Home Page Content
 *** Site Settings
