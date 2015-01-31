@@ -10,5 +10,5 @@ Pip modules:
 * paramiko version 1.15.1
 * pysmb version 1.1.13
 
-Installation instructions for production environments can be found here.<br>
-Installing instructions for development environments can be found here.
+Installation instructions for production environments can be found [here](https://github.com/bplower/cssef/wiki/Production-Installation).<br>
+Installing instructions for development environments can be found [here](https://github.com/bplower/cssef/wiki/Development-Installation).
