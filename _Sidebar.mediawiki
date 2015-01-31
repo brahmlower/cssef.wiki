@@ -26,9 +26,9 @@
 *** Inject Response
 *** Incident Response
 * [https://github.com/bplower/cssef/wiki/Plugins Plugins]
-** [https://github.com/bplower/cssef/wiki/Plugin-Usage Usage]!
-** [https://github.com/bplower/cssef/wiki/Plugin-Development Development]!
-** [https://github.com/bplower/cssef/wiki/Plugin-Reference Endpoint Reference]!
+** ![https://github.com/bplower/cssef/wiki/Plugin-Usage Usage]
+** ![https://github.com/bplower/cssef/wiki/Plugin-Development Development]
+** ![https://github.com/bplower/cssef/wiki/Plugin-Reference Endpoint Reference]
 * Internals
 ** Celery
 * API
