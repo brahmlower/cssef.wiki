@@ -1,3 +1,12 @@
-## Development Installation
+### Ubuntu 14.04
 
-[Herp derpsum](http://herpderpsum.com/) perp dee derp, mer herderder. Sherp berp derpler, herpem serp tee perper merpus terp dee. Sherpus berps herpsum herpler. Berps herderder herpsum herpderpsmer herp. Derperker der herpler derp derpsum berps perp sherpus. Merpus mer perper derpler perp tee. Berps derpus, derpler ler mer nerpy herpem derp der derps. Terp tee herpsum derpus der nerpy herpderpsmer dee. Merpus derp terp ner sherlamer. Derps herpler serp derpus. Derpler sherlamer derpy sherp sherper, ler dee derps. Ler ner derp herpsum sherp. Ler merpus, derp der derpy derperker perp. Der derpler sherlamer herp mer. Herpler derpus mer, derps ner herpy. Merpus herp, nerpy merp herderder. Ler herpsum derperker herpderpsmer herderder perper sherp. Serp derpler herderder berps. Derpus mer, merp derp herpler. Herpem terp serp derps herpsum sherper.
+    $ python --version
+    Python 2.7.6
+    $ sudo apt-get install python-pip
+    ...
+    $ sudo pip install django
+    $ python
+    >>> django.VERSION
+    (1, 7, 4, 'final', 0)
+
+### CentOS 6.5
