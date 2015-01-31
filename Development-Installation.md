@@ -7,7 +7,7 @@ Check that your current python version is 2.7.x
 
 You'll need a git client, the python pip installer, python headers, and a rabbitmq server. If your package manager doesn't already, be sure to enable the rabbitmq server to start at system boot:
 
-    $ sudo apt-get install git python-pip python-dev rabbitmq-server
+    $ sudo apt-get install git sqlite3 python-pip python-dev rabbitmq-server
     ...
     $ sudo update-rc.d rabbitmq-server defaults
      System start/stop links for /etc/init.d/reabbitmq-server already exists.
