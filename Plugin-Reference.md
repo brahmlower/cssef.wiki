@@ -1,5 +1,3 @@
-### Plugin Reference
-
 #### Available functions:
 
 **Plugin(service_obj)**
@@ -21,9 +19,9 @@ This will return the address to the machine specified by the configurations defi
 object, as well as the service configurations for the specific team.
 
 _Arguments_<br>
-* machineaddr (string):
+* machineaddr (str):
 <br>By default, build_address constructs an address based on the team and service configurations, however providing a value for machineaddr will result in an address built using it and the network address/domain name.<br>
-* withport (boolean):
+* withport (bool):
 <br>When set to True, the address has the port prepended to it. The returned value will be in the form \<address\>:\<port\>. For example, _foo.bar:80_.
 
 **Plugin.Test(\*args, \*\*kwargs)**
@@ -32,15 +30,15 @@ _Arguments_<br>
 _Arguments_<br>
 
 #### Builtin values:
-* service_name (string):
+* service_name (str):
 <br>The name of the service, as defined by the service object (not the service module). This is used to retrieve the service specific configurations from the team configurations.
 * points (int):
 <br>The number of points to be awarded should the service be scored as up.
-* connectip (boolean):
+* connectip (bool):
 <br>Value determining how the service should be scored. True indicates the service should be scored using IP addresses, false to score using domain names. This is primarily used for constructing the full address for the machine.
-* networkloc (string):
-<br>This is the machines address. When scoring using domain names, this will be the subdomain name. When scoring via IP addresses, this will be the last octet (assuming a class C network). This is primarily used for constructing the full address for the machine. 
-* port (integer):
+* port (int):
 <br>The port on which to reach the service. This is used in almost every instance except for scoring DNS. NOTE: It is likely this will be deprecated in the future.
-* networkaddr (string):
+* networkloc (str):
+<br>This is the machines address. When scoring using domain names, this will be the subdomain name. When scoring via IP addresses, this will be the last octet (assuming a class C network). This is primarily used for constructing the full address for the machine. 
+* networkaddr (str):
 <br>This is the network address. When scoring using domain names, this will be the FQDN minus the hostname (for instance, 'example.com' rather than 'www.example.com'). When scoring via IP addresses, this will be the first three octets of the IP address, assuming a class C network (for instance, '192.168.1' rather than '192.168.1.100').
