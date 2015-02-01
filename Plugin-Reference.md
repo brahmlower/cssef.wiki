@@ -32,9 +32,15 @@ _Arguments_<br>
 _Arguments_<br>
 
 #### Builtin values:
-* service_name
-* points
-* connectip
-* networkloc
-* port
-* networkaddr
+* service_name (string):
+<br>The name of the service, as defined by the service object (not the service module). This is used to retrieve the service specific configurations from the team configurations.
+* points (int):
+<br>The number of points to be awarded should the service be scored as up.
+* connectip (boolean):
+<br>Value determining how the service should be scored. True indicates the service should be scored using IP addresses, false to score using domain names. This is primarily used for constructing the full address for the machine.
+* networkloc (string):
+<br>This is the machines address. When scoring using domain names, this will be the subdomain name. When scoring via IP addresses, this will be the last octet (assuming a class C network). This is primarily used for constructing the full address for the machine. 
+* port (integer):
+<br>The port on which to reach the service. This is used in almost every instance except for scoring DNS. NOTE: It is likely this will be deprecated in the future.
+* networkaddr (string):
+<br>This is the network address. When scoring using domain names, this will be the FQDN minus the hostname (for instance, 'example.com' rather than 'www.example.com'). When scoring via IP addresses, this will be the first three octets of the IP address, assuming a class C network (for instance, '192.168.1' rather than '192.168.1.100').
